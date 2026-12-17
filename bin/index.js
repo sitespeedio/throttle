@@ -67,6 +67,11 @@ const profiles = {
     down: 20_000,
     up: 5000,
     rtt: 2
+  },
+  wifi: {
+    down: 240_000,
+    up: 120_000,
+    rtt: 1
   }
 };
 
