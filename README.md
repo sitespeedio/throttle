@@ -52,6 +52,7 @@ To make it easier we have pre made profiles, check them out by *throttle --help*
                      edge: up:200 down:240 rtt:420
                      dial: up:30 down:49 rtt:60
                      fois: up:5000 down:20000 rtt:2
+                     wifi: up:120000 down:240000 rtt:1
 ```
 
 You can start throttle with one of the premade profiles:
